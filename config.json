@@ -1,9 +1,81 @@
 {
     "Theme": "Theme1",
-    "PersonalInformationApi": "https://demo4894086.mockable.io/PersonalInformation",
-    "ServiceInformationApi": "https://demo4894086.mockable.io/ServiceInformation",
-    "EducationInformationApi": "https://demo4894086.mockable.io/EducationInformation",
-    "ExperienceInformationApi": "https://demo4894086.mockable.io/ExperienceInformation",
+    "PersonalInformation": {
+        "Name": "Kaman Khadka",
+        "Designation": "Senior Software Developer",
+        "Address": "Jhapa, Nepal",
+        "ShortDescription": "a Senior Software Developer with over 7 years of experience designing, developing, and maintaining enterprise applications using C#, ASP.NET Core, ASP.NET MVC, .NET Framework, SQL Server, and REST APIs. I specialize in delivering scalable fintech and ERP solutions across the full software development lifecycle, from requirements analysis and system design to deployment and maintenance.",
+        "ResumeLink": "https://kamankhadka.com.np",
+        "ImageLink": "https://avatars.githubusercontent.com/SilentCoder52626"
+    },
+    "ServiceInformation": [
+        {
+            "la_icon": "las la-university",
+            "Topic": "Enterprise & Fintech Software",
+            "ShortDescription": "Designing, developing, and maintaining enterprise financial and ERP software using C#, ASP.NET Core, ASP.NET MVC, and SQL Server, delivered end-to-end from requirements to deployment."
+        },
+        {
+            "la_icon": "las la-server",
+            "Topic": "Backend & REST API Development",
+            "ShortDescription": "Building scalable backend modules and RESTful APIs for system integration, following SOLID principles, clean code, and MVC architecture."
+        },
+        {
+            "la_icon": "las la-database",
+            "Topic": "Database Design & Optimization",
+            "ShortDescription": "Designing databases and optimizing SQL Server, MySQL, and PostgreSQL queries, stored procedures, and reports to improve application performance."
+        },
+        {
+            "la_icon": "las la-users-cog",
+            "Topic": "Code Review & Mentoring",
+            "ShortDescription": "Performing code reviews and mentoring junior developers, collaborating with business analysts, QA engineers, and clients in Agile environments."
+        }
+    ],
+    "EducationInformation": [
+        {
+            "Course": "Master of Computer Application (MCA)",
+            "University": "Kantipur City College, Kathmandu",
+            "StartYear": "2023",
+            "EndYear": "2025",
+            "ShortDescription": "Postgraduate study in computer applications, building on professional experience in enterprise and fintech software development."
+        },
+        {
+            "Course": "Bachelor of Computer Application (BCA)",
+            "University": "Gomendra Multiple College, Birtamod",
+            "StartYear": "2017",
+            "EndYear": "2022",
+            "ShortDescription": "Undergraduate degree covering programming, database systems, and software engineering fundamentals."
+        },
+        {
+            "Course": "Higher Secondary Education (+2), Management with Computer Science",
+            "University": "Birtamod, Nepal",
+            "StartYear": "",
+            "EndYear": "",
+            "ShortDescription": "Higher secondary education with a focus on management and computer science."
+        }
+    ],
+    "ExperienceInformation": [
+        {
+            "JobTitle": "Software Developer",
+            "CompanyName": "Asteroid Venture, Lalitpur",
+            "StartYear": "Feb 2022",
+            "EndYear": "Present",
+            "ShortDescription": "Develop and maintain enterprise financial software for the LOAMS (XmartCredit) platform. Design and implement scalable backend modules using ASP.NET Core, C#, and SQL Server, and develop RESTful APIs for system integration. Collaborate with business analysts, project managers, QA engineers, and clients to gather requirements and deliver business solutions, optimize SQL queries, participate in architecture discussions, perform code reviews, mentor junior developers, and resolve production issues."
+        },
+        {
+            "JobTitle": "Software Developer",
+            "CompanyName": "Crystal Solution, Birtamod",
+            "StartYear": "Dec 2018",
+            "EndYear": "Jan 2022",
+            "ShortDescription": "Developed ERP software modules for business management systems, building backend functionality with C#, ASP.NET MVC, and SQL Server. Designed and optimized database queries, stored procedures, and reports, enhanced legacy applications with modern development practices, and participated in requirement analysis, design, implementation, testing, and deployment."
+        },
+        {
+            "JobTitle": "Instructor (Part-Time)",
+            "CompanyName": "IIHT Nepal, Birtamod",
+            "StartYear": "Jan 2018",
+            "EndYear": "Nov 2018",
+            "ShortDescription": "Delivered programming courses in C, C#, and Java, taught object-oriented programming concepts, guided students through practical programming projects, and mentored beginner programmers in software development fundamentals."
+        }
+    ],
     "DevToUserName": "silentcoder52626",
     "GithubUserName": "SilentCoder52626",
     "GithubLink" : "https://github.com/SilentCoder52626",

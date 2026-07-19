@@ -6,11 +6,11 @@ export default {
   data() {
     return {
       ConfigData: Config,
-      PersonaInformation: null,
-      ServicesInfo: null,
+      PersonaInformation: Config.PersonalInformation,
+      ServicesInfo: Config.ServiceInformation,
       ProjectsInfo: null,
-      EducationInfo: null,
-      ExperienceInfo: null,
+      EducationInfo: Config.EducationInformation,
+      ExperienceInfo: Config.ExperienceInformation,
       BlogData: null,
       ContactData: {
         Name: "",
@@ -45,14 +45,6 @@ export default {
   mounted() {
 
     return Promise.all([
-      fetch(this.ConfigData.PersonalInformationApi)
-        .then((res) => res.json())
-        .then((data) => this.PersonaInformation = data)
-        .catch((e) => console.log(e.message)),
-      fetch(this.ConfigData.ServiceInformationApi)
-        .then((res) => res.json())
-        .then((data) => this.ServicesInfo = data)
-        .catch((e) => console.log(e.message)),
       fetch(this.GithubFetchLink)
         .then((res) => res.json())
         .then((data) => {
@@ -65,14 +57,6 @@ export default {
           }
           this.ProjectsInfo = data.sort(compare).reverse().slice(0, this.ConfigData.GithubProjectContToShow);
         }).catch(e => console.log(e.message)),
-      fetch(this.ConfigData.EducationInformationApi)
-        .then((res) => res.json())
-        .then((data) => this.EducationInfo = data)
-        .catch((e) => console.log(e.message)),
-      fetch(this.ConfigData.ExperienceInformationApi)
-        .then((res) => res.json())
-        .then((data) => this.ExperienceInfo = data)
-        .catch((e) => console.log(e.message)),
       fetch(this.DevToFetchLink)
         .then((res) => res.json())
         .then((data) => {
