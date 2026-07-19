@@ -53,27 +53,78 @@
             "ShortDescription": "Higher secondary education with a focus on management and computer science."
         }
     ],
+    "SkillInformation": [
+        {
+            "Category": "Programming Languages",
+            "Skills": ["C#", "C", "JavaScript", "SQL"]
+        },
+        {
+            "Category": "Backend Technologies",
+            "Skills": ["ASP.NET Core", "ASP.NET MVC", ".NET Framework", "REST APIs"]
+        },
+        {
+            "Category": "Frontend Technologies",
+            "Skills": ["HTML5", "CSS3","Bootstrap", "JavaScript", "jQuery", "Vue.js", "React.js"]
+        },
+        {
+            "Category": "Databases",
+            "Skills": ["Microsoft SQL Server", "MySQL", "PostgreSQL"]
+        },
+        {
+            "Category": "Software Engineering",
+            "Skills": ["Object-Oriented Programming (OOP)", "SOLID Principles", "MVC Architecture", "Clean Code", "Design Patterns", "RESTful API Development", "Agile/Scrum"]
+        },
+        {
+            "Category": "Tools",
+            "Skills": ["Git", "Azure DevOps", "Team Foundation Server (TFS)", "IIS"]
+        }
+    ],
     "ExperienceInformation": [
         {
             "JobTitle": "Software Developer",
             "CompanyName": "Asteroid Venture, Lalitpur",
             "StartYear": "Feb 2022",
             "EndYear": "Present",
-            "ShortDescription": "Develop and maintain enterprise financial software for the LOAMS (XmartCredit) platform. Design and implement scalable backend modules using ASP.NET Core, C#, and SQL Server, and develop RESTful APIs for system integration. Collaborate with business analysts, project managers, QA engineers, and clients to gather requirements and deliver business solutions, optimize SQL queries, participate in architecture discussions, perform code reviews, mentor junior developers, and resolve production issues."
+            "ShortDescription": [
+                "Develop and maintain enterprise financial software for the LOAMS (XmartCredit) platform.",
+                "Design and implement scalable backend modules using ASP.NET Core, C#, and SQL Server.",
+                "Develop and maintain RESTful APIs for system integration.",
+                "Write clean, reusable, and maintainable code following SOLID principles and best practices.",
+                "Collaborate with business analysts, project managers, QA engineers, and clients to gather requirements and deliver business solutions.",
+                "Optimize SQL queries and improve application performance.",
+                "Participate in software architecture discussions and technical design decisions.",
+                "Investigate and implement new fintech features and workflow improvements.",
+                "Perform code reviews and mentor junior developers.",
+                "Resolve production issues and continuously improve application stability and reliability."
+            ]
         },
         {
             "JobTitle": "Software Developer",
             "CompanyName": "Crystal Solution, Birtamod",
             "StartYear": "Dec 2018",
             "EndYear": "Jan 2022",
-            "ShortDescription": "Developed ERP software modules for business management systems, building backend functionality with C#, ASP.NET MVC, and SQL Server. Designed and optimized database queries, stored procedures, and reports, enhanced legacy applications with modern development practices, and participated in requirement analysis, design, implementation, testing, and deployment."
+            "ShortDescription": [
+                "Developed ERP software modules for business management systems.",
+                "Built backend functionality using C#, ASP.NET MVC, and SQL Server.",
+                "Designed and optimized database queries, stored procedures, and reports.",
+                "Enhanced legacy applications with modern development practices.",
+                "Participated in requirement analysis, software design, implementation, testing, and deployment.",
+                "Collaborated with team members to deliver software projects on schedule.",
+                "Investigated and resolved production issues and software defects.",
+                "Assisted in client support and software maintenance."
+            ]
         },
         {
             "JobTitle": "Instructor (Part-Time)",
             "CompanyName": "IIHT Nepal, Birtamod",
             "StartYear": "Jan 2018",
             "EndYear": "Nov 2018",
-            "ShortDescription": "Delivered programming courses in C, C#, and Java, taught object-oriented programming concepts, guided students through practical programming projects, and mentored beginner programmers in software development fundamentals."
+            "ShortDescription": [
+                "Delivered programming courses in C, C#, and Java.",
+                "Taught object-oriented programming concepts.",
+                "Guided students through practical programming projects.",
+                "Mentored beginner programmers in software development fundamentals."
+            ]
         }
     ],
     "DevToUserName": "silentcoder52626",

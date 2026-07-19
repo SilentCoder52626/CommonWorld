@@ -11,6 +11,7 @@ export default {
       ProjectsInfo: null,
       EducationInfo: Config.EducationInformation,
       ExperienceInfo: Config.ExperienceInformation,
+      SkillsInfo: Config.SkillInformation,
       BlogData: null,
       ContactData: {
         Name: "",
@@ -113,6 +114,9 @@ export default {
           </li>
           <li class="nav-item">
             <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#skills" class="nav-link">Skills</a>
           </li>
           <li v-if="this.ConfigData.DevToUserName" class="nav-item">
             <a href="#blogs" class="nav-link">Blog</a>
@@ -278,7 +282,7 @@ export default {
               <div class="bg-base p-4 rounded-4 shadow-effect">
                 <h4>{{ exp.JobTitle }}</h4>
                 <p class="text-brand mb-2">{{ exp.CompanyName }} ({{ exp.StartYear }} - {{ exp.EndYear }})</p>
-                <ShortDescriptionView :ShortDescription="exp.ShortDescription"/>
+                <p v-for="(line, index) in exp.ShortDescription" :key="index" class="mb-1">{{ line }}</p>
 
               </div>
             </div>
@@ -295,6 +299,38 @@ export default {
       </div>
     </section>
     <!-- //ABOUT -->
+
+    <!-- SKILLS -->
+    <section id="skills" class="full-height px-lg-5">
+      <div class="container">
+
+        <div class="row pb-4" data-aos="fade-up">
+          <div class="col-lg-8">
+            <h6 class="text-brand">SKILLS</h6>
+            <h1>My Technical Skills</h1>
+          </div>
+        </div>
+
+        <div class="row gy-4" v-if="this.SkillsInfo">
+          <div v-for="group in SkillsInfo" class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="bg-base p-4 rounded-4 shadow-effect h-100">
+              <h5 class="mb-3">{{ group.Category }}</h5>
+              <div class="skill-badges">
+                <span v-for="skill in group.Skills" class="skill-badge">{{ skill }}</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="row gy-4" v-else>
+          <div class="loader-div">
+            <span class="loader"></span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- //SKILLS -->
 
     <!-- BLOG -->
     <section id="blogs" v-if="this.ConfigData.DevToUserName" class="full-height px-lg-5">

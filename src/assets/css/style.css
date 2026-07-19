@@ -208,6 +208,23 @@ img {
     margin: 0 5px;
 }
 
+/* SKILLS */
+.skill-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-badge {
+    padding: 6px 16px;
+    border-radius: 100px;
+    background-color: var(--color-base2);
+    border: 1px solid var(--color-brand);
+    color: var(--color-brand);
+    font-size: 14px;
+    font-weight: 600;
+}
+
 /* Loader */
 .loader-div{
     display: flex;
