@@ -124,6 +124,9 @@ export default {
           <li class="nav-item">
             <a href="#contact" class="nav-link">Contact</a>
           </li>
+          <li class="nav-item">
+            <a href="/devprep/" target="_blank" class="nav-link">Dev Prep</a>
+          </li>
 
         </ul>
       </div>

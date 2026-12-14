@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "postinstall": "npm --prefix devprep ci",
+    "build": "vite build && npm run build:devprep",
+    "build:devprep": "npm --prefix devprep run build -- --outDir ../dist/devprep --emptyOutDir",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -16,7 +18,7 @@
     "vuex": "^4.0.2"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^4.0.0",
-    "vite": "^4.0.0"
+    "@vitejs/plugin-vue": "^6.1.1",
+    "vite": "^8.4.3"
   }
 }

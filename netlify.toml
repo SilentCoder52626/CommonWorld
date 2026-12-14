@@ -1,0 +1,25 @@
+# Builds the Vue portfolio into dist/ and the DevPrep React app into dist/devprep/.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # DevPrep uses Vite 8, which needs Node 20.19+.
+  NODE_VERSION = "22"
+
+# DevPrep client-side routes (e.g. /devprep/read/xyz) must serve the DevPrep app shell on refresh.
+[[redirects]]
+  from = "/devprep"
+  to = "/devprep/"
+  status = 301
+
+[[redirects]]
+  from = "/devprep/*"
+  to = "/devprep/index.html"
+  status = 200
+
+# Portfolio SPA fallback.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
