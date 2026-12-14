@@ -46,7 +46,9 @@ export default {
 </script>
 <style>
 .page_404 {
-    padding: 40px 0;
+    /* Self-contained: Bootstrap is no longer global (only Theme1 loads it). */
+    padding: 40px 16px;
+    text-align: center;
     background: #fff;
     font-family: 'Arvo', serif;
 }

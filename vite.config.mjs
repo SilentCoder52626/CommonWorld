@@ -1,8 +1,10 @@
 import { fileURLToPath, pathToFileURL, URL } from 'node:url'
 import { execFileSync } from 'node:child_process'
+import { existsSync } from 'node:fs'
 
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
+import tailwindcss from '@tailwindcss/vite'
 
 const devprepRoot = fileURLToPath(new URL('./devprep', import.meta.url))
 
@@ -13,6 +15,12 @@ function devprepDev() {
     name: 'devprep-dev',
     apply: 'serve',
     async configureServer(server) {
+      if (!existsSync(`${devprepRoot}/node_modules/vite`)) {
+        throw new Error(
+          "DevPrep's dependencies are not installed. Run `npm --prefix devprep ci` (or a plain `npm install`, whose postinstall does it), then start the dev server again."
+        )
+      }
+
       // Same as DevPrep's own `predev`: generate public/content/content.json from the Markdown files.
       execFileSync(process.execPath, ['scripts/build-content.mjs'], { cwd: devprepRoot, stdio: 'inherit' })
 
@@ -39,7 +47,8 @@ function devprepDev() {
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [vue(), devprepDev()],
+  // Tailwind only reaches the files its stylesheet names with @source (see src/assets/css/theme3.css).
+  plugins: [vue(), tailwindcss(), devprepDev()],
   // devprep/ is a separate React app with its own build; keep Vite's dep scan to the portfolio only.
   optimizeDeps: {
     entries: ['index.html']

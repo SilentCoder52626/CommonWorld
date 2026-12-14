@@ -1,6 +1,9 @@
 <script>
 import Config from "/config.json"
 import ShortDescriptionView from "../../components/description.vue"
+// Bootstrap is loaded here, not in index.html, so it only ships with this theme
+// (Theme3 uses Tailwind, whose base styles would clash with Bootstrap's).
+import "../../assets/css/bootstrap.min.css"
 import "../../assets/css/style.css"
 export default {
   data() {

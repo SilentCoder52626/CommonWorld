@@ -18,7 +18,9 @@
     "vuex": "^4.0.2"
   },
   "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
     "@vitejs/plugin-vue": "^6.1.1",
+    "tailwindcss": "^4.3.5",
     "vite": "^8.4.3"
   }
 }
